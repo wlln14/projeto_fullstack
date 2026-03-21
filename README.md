@@ -1,4 +1,4 @@
-Cadastro de alunos projeto fullstack
+Cadastro de alunos projeto fullstack com CRUD 
 
 Backend: 
 Springboot (Spring web, Spring Data JPA, MySQL Driver, Lombok)
